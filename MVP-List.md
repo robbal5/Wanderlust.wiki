@@ -6,6 +6,7 @@ Wanderlust is a clone of Airbnb - a vacationing website allowing users to make s
 
 ## 2) User Authentication (2 days)
 * Entry page with interface for users to login or sign up
+* Error messages provided when invalid information is provided at sign in/sign up
 * Function to allow users to sign in as a demo user
 * Sign up process to include additional user information including email, address, etc.
 * Signed in users have ability to manage reservations associated to their account
