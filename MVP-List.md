@@ -8,13 +8,13 @@ Wanderlust is a clone of Airbnb - a vacationing website allowing users to make s
 * Entry page with interface for users to login or sign up
 * Function to allow users to sign in as a demo user
 * Sign up process to include additional user information including email, address, etc.
-* Signed in users can place reservations on properties
+* Signed in users have ability to manage reservations associated to their account
 
 ## 3) Place Reservations (2 days)
-* Logged in Users can create, update, and delete new reservations
+* Logged in Users can create, update, and delete reservations
 * Logged in Users can view past and upcoming trips on the Trips page
 
-## 4) Home Page (1 day)
+## 4) Home Page (1.5 day)
 * Home page provides links for sign up/sign in
 * Home page provides aesthetic welcoming to the user
 * Home page provides links to explore pre-existing search criteria
@@ -27,7 +27,7 @@ Wanderlust is a clone of Airbnb - a vacationing website allowing users to make s
 
 ## 6) Location Profile Page (1.5 days)
 * Allows users to view photos of the property
-* Users can view general information about the property including location, price, rules, etc.
+* Users can view general information about the property including address, pricing, rules, etc.
 * Logged in users can make a reservation from the page
 
 ## 7) Production ReadME (0.5 days)
