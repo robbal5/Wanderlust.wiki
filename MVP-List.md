@@ -17,19 +17,19 @@ Wanderlust is a clone of Airbnb - a vacationing website allowing users to make s
 * Utilize AWS to host images for each site
 * Spots page allows users to view general information about the property including address, pricing, rules, etc.
 
-## 4) Map (2 days)
+## 4) Map (1.5 days)
 * Search page integrates with Google maps to display location of properties
 * Search page allows for a property to be selected and the location profile page to launch
 * Map allows for flexible usage and updating along with filter criteria
 
-## 5) Place Reservations (2 days)
+## 5) Booking (1.5 days)
 * Logged in Users can create, update, and delete reservations
 * Logged in Users can view past and upcoming trips on the Trips page
 * Logged in users can make a reservation from the spots page
 
-## 6) Search (1.5 days)
-* Home page provides links to explore pre-existing search criteria
-* Home page allows user to enter custom search criteria and launch the search page
-* Result of search criteria updates the listings page and accompanying map to display only matching properties 
+## 6) Reviews (2 days)
+* Reviews to consist of a title, body, and rating (1-5)
+* Reviews to be viewed on the detailed page for a property
+* Logged in users can create and delete their own reviews
 
 ## 7) Production ReadME (0.5 days)
