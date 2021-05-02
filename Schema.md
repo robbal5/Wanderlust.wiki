@@ -1,4 +1,4 @@
 | Column name | Data type   | Details
 | ----------- | ----------- | -------
-| Header      | Title       |
+| Header      | Title  page     |
 | Paragraph   | Text        |
