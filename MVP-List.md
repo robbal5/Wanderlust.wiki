@@ -22,12 +22,12 @@ Wanderlust is a clone of Airbnb - a vacationing website allowing users to make s
 * Search page allows for a property to be selected and the location profile page to launch
 * Map allows for flexible usage and updating along with filter criteria
 
-## 5) Booking (1.5 days)
+## 5) Booking (2 days)
 * Logged in Users can create, update, and delete reservations
 * Logged in Users can view past and upcoming trips on the Trips page
 * Logged in users can make a reservation from the spots page
 
-## 6) Reviews (2 days)
+## 6) Reviews (1.5 days)
 * Reviews to consist of a title, body, and rating (1-5)
 * Reviews to be viewed on the detailed page for a property
 * Logged in users can create and delete their own reviews
