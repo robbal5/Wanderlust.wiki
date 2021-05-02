@@ -1,67 +1,120 @@
 # Postgres Database Schema
 
 ## Users
-| Column name | Data type   | Details
-| ----------- | ----------- | -------
-| id              | Integer | not null, primary key
-| email           | String  | not null, indexed, unique
-| password_digest | String  | not null
-| session_token   | String  | not null, indexed, unique
-| phone_number    | Integer | not null, unique
-| date_of_birth   | Date    | not null
-| gender          | String  | not null, inclusion in [Male, Female, Other]
-| address_id      | Integer | not null, indexed
-| created_at      | Datetime| not null
-| updated_at      | Datetime| not null
+| Column name     | Data type   | Details
+| -----------     | ----------- | -------
+| id              | Integer     | not null, primary key
+| email           | String      | not null, indexed, unique
+| password_digest | String      | not null
+| session_token   | String      | not null, indexed, unique
+| name            | String      | not null, indexed
+| phone_number    | Integer     | not null, unique
+| date_of_birth   | Date        | not null
+| address_id      | Integer     | not null, indexed
+| created_at      | Datetime    | not null
+| updated_at      | Datetime    | not null
+
+* index on email, unique: true
+* index on session_token, unique: true
+* index on name
+* index on address_id 
 
 ## Properties
-| Column name | Data type   | Details
-| ----------- | ----------- | -------
-| id              | Integer | not null, primary key
-| name           | String  | not null, indexed, unique
-| address_id | String  | not null
-|   | String  | not null, indexed, unique
-| phone_number    | Integer | not null, unique
-| date_of_birth   | Date    | not null
-| gender          | String  | not null, inclusion in [Male, Female, Other]
-| address_id      | Integer | not null, indexed
-| created_at      | Datetime| not null
-| updated_at      | Datetime| not null
+| Column name      | Data type   | Details
+| -----------      | ----------- | -------
+| id               | Integer     | not null, primary key
+| address_id       | String      | not null, indexed
+| user_id          | Integer     | not null, indexed
+| name             | String      | not null
+| description      | Text        | not null
+| number_of_guests | Integer     | not null
+| entire_home      | Boolean     | not null
+| price            | Integer     | not null
+| created_at       | Datetime    | not null
+| updated_at       | Datetime    | not null
+
+* index on address_id
+* index on user_id
+* address_id references addresses
+* user_id references users
 
 ## Reservations
-
-## Cities
 | Column name | Data type   | Details
 | ----------- | ----------- | -------
-| id           | Integer | not null, primary key
-| name         | String  | not null, unique
-| state_id     | Integer | not null, indexed
-| created_at   | Datetime| not null
-| updated_at   | Datetime| not null
+| id          | Integer     | not null, primary key
+| property_id | Integer     | not null, indexed
+| user_id     | Integer     | not null, indexed
+| start_date  | Date        | not null
+| end_date    | Date        | not null
+| created_at  | Datetime    | not null
+| updated_at  | Datetime    | not null
+
+* index on property_id
+* index on user_id
+* validation on uniqueness of [property_id, date range]
+property_id references **property**
+
+## Cities
+| Column name  | Data type   | Details
+| -----------  | ----------- | -------
+| id           | Integer     | not null, primary key
+| name         | String      | not null, unique
+| state_id     | Integer     | not null, indexed
+| created_at   | Datetime    | not null
+| updated_at   | Datetime    | not null
+
+* index on state_id
+* unique name
 
 ## States
 | Column name | Data type   | Details
 | ----------- | ----------- | -------
 | id           | Integer | not null, primary key
 | name         | String  | not null, unique
-| country_id     | Integer | not null, indexed
 | created_at   | Datetime| not null
 | updated_at   | Datetime| not null
 
-## Countries
-| Column name | Data type   | Details
-| ----------- | ----------- | -------
-| id           | Integer | not null, primary key
-| name         | String  | not null, unique
-| created_at   | Datetime| not null
-| updated_at   | Datetime| not null
+* unique name
 
 ## Addresses
+| Column name   | Data type   | Details
+| -----------   | ----------- | -------
+| id            | Integer     | not null, primary key
+| state_id      | Integer     | not null, indexed
+| city_id       | Integer     | not null, indexed
+| street_address| String      | not null
+| zip_code      | Integer     | not null
+| created_at    | Datetime    | not null
+| updated_at    | Datetime    | not null
+
+* index on state_id
+* index on city_id
 
 ## Photos
+| Column name     | Data type   | Details
+| -----------     | ----------- | -------
+| id              | Integer     | not null, primary key
+| property_id     | Integer     | not null, indexed
+| url             | String      | not null
+| profile_picture | Boolean     | not null
+| created_at      | Datetime    | not null
+| updated_at      | Datetime    | not null
+
+* index on property_id
 
 ## Reviews
+| Column name  | Data type   | Details
+| -----------  | ----------- | -------
+| id           | Integer     | not null, primary key
+| property_id  | Integer     | not null, indexed
+| user_id      | Integer     | not null, indexed
+| review       | Text        | not null
+| rating       | Integer     | not null
+| created_at   | Datetime    | not null
+| updated_at   | Datetime    | not null
 
+* index on property_id
+* index on user_id
 
 
 
