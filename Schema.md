@@ -9,3 +9,5 @@
 | date_of_birth   | Date    | not null
 | gender          | String  | not null, inclusion in [Male, Female, Other]
 | address_id      | Integer | not null, indexed
+| created_at      | Datetime| not null
+| updated_at      | Datetime| not null
