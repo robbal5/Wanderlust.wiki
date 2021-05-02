@@ -3,7 +3,7 @@
 ## Users
 | Column name     | Data type   | Details
 | -----------     | ----------- | -------
-| id              | Integer     | not null, primary key
+| >id              | Integer     | not null, primary key
 | email           | String      | not null, indexed, unique
 | password_digest | String      | not null
 | session_token   | String      | not null, indexed, unique
