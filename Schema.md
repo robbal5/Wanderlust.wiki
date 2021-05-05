@@ -11,7 +11,6 @@
 | `phone_number`    | Integer     | not null, unique
 | `date_of_birth`   | Date        | not null
 | `address_id`      | Integer     | not null, indexed
-| `profile_picture` | String      |
 | `created_at`      | Datetime    | not null
 | `updated_at`      | Datetime    | not null
 
