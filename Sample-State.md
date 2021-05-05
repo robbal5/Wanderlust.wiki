@@ -8,7 +8,6 @@
                 email: "rbalistreri5@gmail.com",
                 name: "Robby Balistreri"
             },
-
             2: {
                 id: 2,
                 email: "spencer.robbins@aol.com",
@@ -31,7 +30,6 @@
                 selfCheckIn: false,
                 price: 200,
             },
-
             2: {
                 id: 2,
                 address_id: 14,
@@ -54,19 +52,16 @@
                 name: "Wifi",
                 icon: "path/internet.png",
             },
-
             2: {
                 id: 2,
                 name: "Dryer"
                 icon: "path/dryer.png",
             },
-
             3: {
                 id: 3,
                 name: "Kitchen",
                 icon: "path/kitchen.png",
             },
-
             4: {
                 id: 4,
                 name: "TV",
@@ -80,25 +75,21 @@
                 propertyId: 1,
                 amenityId: 1,
             },
-
             2: {
                 id: 2,
                 propertyId: 1,
                 amenityId: 2,
             },
-
             3: {
                 id: 3,
                 propertyId: 1,
                 amenityId: 4,
             },
-
             4: {
                 id: 4,
                 propertyId: 2,
                 amenityId: 2,
             },
-
         },
 
         reservations: {
@@ -118,13 +109,11 @@
                 name: "Chicago",
                 stateId: 26
             },
-
             2: {
                 id: 2,
                 name: "New York",
                 stateId: 14,
             },
-
             3: {
                 id: 3,
                 name: "San Francisco",
@@ -137,12 +126,10 @@
                 id: 7,
                 name: "California",
             },
-
             14: {
                 id: 14,
                 name: "New York",
             },
-
             26: {
                 id: 26,
                 name: "Illinois"
@@ -177,14 +164,12 @@
                 url: "somepath.png",
                 profilePicture: true,
             },
-
             8: {
                 id: 8,
                 propertyId: 1,
                 url: "someotherpath.png",
                 profilePicture: false,
             },
-
         },
 
         reviews: {
@@ -196,7 +181,6 @@
                 rating: 5,
                 review_date: 4/15/21
             },
-
             2: {
                 id: 2,
                 propertyId: 1,
