@@ -20,23 +20,46 @@
 * index on `address_id`
 
 ## Properties
-| Column name        | Data type   | Details
-| -----------        | ----------- | -------
-| `id`               | Integer     | not null, primary key
-| `address_id`       | String      | not null, indexed
-| `user_id`          | Integer     | not null, indexed
-| `name`             | String      | not null
-| `description`      | Text        | not null
-| `number_of_guests` | Integer     | not null
-| `entire_home`      | Boolean     | not null
-| `price`            | Integer     | not null
-| `created_at`       | Datetime    | not null
-| `updated_at`       | Datetime    | not null
+| Column name          | Data type   | Details
+| -----------          | ----------- | -------
+| `id`                 | Integer     | not null, primary key
+| `address_id`         | String      | not null, indexed
+| `user_id`            | Integer     | not null, indexed
+| `name`               | String      | not null
+| `description`        | Text        | not null
+| `number_of_guests`   | Integer     | not null
+| `number_of_bedrooms` | Integer     | not null
+| `number_of_beds`     | Integer     | not null
+| `number_of_baths`    | Integer     | not null
+| `entire_home`        | Boolean     | not null
+| `enhanced_clean`     | Boolean     | not null
+| `self_check_in`      | Boolean     | not null
+| `price`              | Integer     | not null
+| `created_at`         | Datetime    | not null
+| `updated_at`         | Datetime    | not null
 
 * index on `address_id`
 * index on `user_id`
 * `address_id` references `addresses`
 * `user_id` references `users`
+
+## Amenities
+| Column name   | Data type   | Details
+| -----------   | ----------- | -------
+| `id`          | Integer     | not null, primary key
+| `name`        | String      | not null, inclusion specified
+| `icon_url`    | String      | 
+
+* preset list of amenities for properties to select from, inclusion validation on the name
+
+## Property Amenities
+| Column name   | Data type   | Details
+| -----------   | ----------- | -------
+| `id`          | Integer     | not null, primary key
+| `property_id` | Integer     | not null
+| `amenity_id`  | Integer     | not null
+
+* Joins table for Properties and Amenities
 
 ## Reservations
 | Column name   | Data type   | Details
@@ -85,6 +108,8 @@
 | `city_id`       | Integer     | not null, indexed
 | `street_address`| String      | not null
 | `zip_code`      | Integer     | not null
+| `latitude`      | Float       | not null
+| `longitude`     | Float       | not null
 | `created_at`    | Datetime    | not null
 | `updated_at`    | Datetime    | not null
 
