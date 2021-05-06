@@ -26,19 +26,19 @@ Note: Navigation paths for logged in vs non logged in users do not differ for th
            * `PropertiesIndexItem`
                 * `PropertiesImage`
                 * `PropertiesIntro`
-  * `Map` // I'm not sure how to delineate the components required for a Google Maps API. This is an area I will continue to need to flush 
+  * `Map` Note: I'm not sure how to delineate the components required for a Google Maps API. This is an area I will continue to need to flush 
                out.
 
 * `/property/:property_id`
      * `PropertyHeader`
      * `PropertyPhotos`
      * `PropertyDetails`
-          * `PropertyMains` //includes details like bedroom #'s, guest #'s, Entire home, etc.
+          * `PropertyMains` Note: Includes details like bedroom #'s, guest #'s, Entire home, etc.
           * `PropertyAmenitiesIndex`
               * `PropertyAmenitiesIndexItem`
           * `PropertyReviewsIndex`
               * `PropertyReviewsIndexItem`
-          * `Location` //Similar to above comment on components related to Google Maps API
+          * `Location` Note: Similar to above comment on components related to Google Maps API
      * `PropertyReservation`
 
 * `/trips` // Displays current user's existing reservations
