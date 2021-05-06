@@ -3,7 +3,7 @@
    * App
        * `NavHeader`
            * `Search`
-           * `User panel`
+           * `UserPanel`
        * [Main Component]
        * `Footer`
 
