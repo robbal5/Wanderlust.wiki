@@ -1,0 +1,2 @@
+## HTML
+* `Get /` `StaticPageController#root`
