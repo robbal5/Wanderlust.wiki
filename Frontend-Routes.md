@@ -12,8 +12,8 @@ Note: Navigation paths for logged in vs non logged in users do not differ for th
 ## Either:
 
 * `/`
-    * `IntroPane'
-    * `HomeResources'
+    * `IntroPane`
+    * `HomeResources`
          * `ExploreNearbyIndex`
              * `ExploreNearbyItem`
          * `LiveAnywhereSection`
