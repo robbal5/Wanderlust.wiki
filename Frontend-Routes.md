@@ -41,7 +41,7 @@ Note: Navigation paths for logged in vs non logged in users do not differ for th
           * `Location` Note: Similar to above comment on components related to Google Maps API
      * `PropertyReservation`
 
-* `/trips` // Displays current user's existing reservations
+* `/trips` Note: Displays current user's existing reservations
     * `TripsIndex`
          * `TripsIndexItem`
 
