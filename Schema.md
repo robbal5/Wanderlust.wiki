@@ -31,7 +31,7 @@
 | `number_of_bedrooms` | Integer     | not null
 | `number_of_beds`     | Integer     | not null
 | `number_of_baths`    | Integer     | not null
-| `entire_home`        | Boolean     | not null
+| `type_of_place`      | String      | not null, limited inclusion
 | `enhanced_clean`     | Boolean     | not null
 | `self_check_in`      | Boolean     | not null
 | `price`              | Integer     | not null
